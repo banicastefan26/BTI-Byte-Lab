@@ -48,18 +48,25 @@ Salvați aceste însemnări înainte de commitul final. După ultimul push, veri
 
 ## EN-GB · S05
 
-- Prediction before running (input → expected result):
-- Observed result and comparison with my prediction:
-- What I changed in lab.js and why:
-- Confirmation: the change appears in my repository after pushing:
+- My prediction: 0 → 00, 5 → 05, 255 → FF.
+- The results matched my predictions.
+- Before changing the code, I ran the baseline tests
+  and all 26 passed.
+- I completed toHex8() by following the example of
+  toBinary8(). I changed the base to 16, added padding
+  for two characters, and used toUpperCase().
+- I also added a custom test for 15, expecting 0F.
+- After running S05, all 32 tests passed, including
+  the test for all 256 possible byte values.
+- Confirmation after push: Pending.
 
 ### What I need to resume work
 
-- My repository URL:
-- Local folder:
-- Completed stage and branch:
-- First check at the next seminar:
-
+- Repository: https://github.com/banicastefan26/BTI-Byte-Lab
+- Local folder: D:\UNI\AN 1 SEM 1\BTI-Byte-Lab
+- Stage: S05, branch main.
+- Next step: Investigate the signed byte conversion
+  in S06.
 ## EN-GB · S06
 
 - Observed problem (input / expected / observed):
