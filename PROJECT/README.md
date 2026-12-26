@@ -28,7 +28,7 @@ La început, rulați verificările codului de bază furnizat, alegând **Codul d
 
 ### Progresul meu — completez după verificare
 
-- [ ] S05: conversie hexazecimală pe două caractere, teste, înregistrarea modificărilor (commit) și trimiterea lor în repository-ul de pe GitHub (push).
+- [x] S05: conversie hexazecimală pe două caractere, teste, înregistrarea modificărilor (commit) și trimiterea lor în repository-ul de pe GitHub (push).
 - [ ] S06: ipoteză proprie, consultarea Gemini sau a răspunsului de rezervă, verificarea unei afirmații printr-un test, remediere, integrarea cererii de modificare (pull request, PR) și actualizarea copiei locale a ramurii main.
 - [ ] S07: varianta **[A / B]**, trei teste proprii, commit final, push, verificare dintr-o clonă nouă și predare în Moodle.
 
