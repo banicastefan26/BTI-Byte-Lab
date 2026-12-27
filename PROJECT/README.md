@@ -64,11 +64,22 @@ Start with **baseline**. S05, S06 and S07 also check the preceding stages; later
 
 ### My progress — complete after checking
 
-- [  ] S05: two-character hexadecimal output, tests, commit and push.
-            All 32 tests passed. 
-- [ ] S06: my hypothesis, Gemini or the prepared fallback, a test of the claim, a fix, a merged PR and an updated local main branch.
-- [ ] S07: variant **[A / B]**, three custom tests, final commit, push, fresh clone and Moodle submission.
+- [x] S05: two-character hexadecimal output, tests,
+  commit and push. All 32 tests passed.
 
-Additional instructions or limitations of my version: Hexadecimal conversion is complete. Signed conversion and parity still need to be completed.
-Project source, template address: https://github.com/antonioclim/BBS-bit-byte-starter
-Complete `evidence.md` as you work. Record the final SHA only in Moodle, after the last commit and push.
+- [ ] S06: The signed conversion bug is fixed.
+  All 38 tests passed on the fix branch.
+  Pull request and merge are still pending.
+
+- [ ] S07: variant **[A / B]**, three custom tests,
+  final commit, push, fresh clone and Moodle submission.
+
+Additional instructions or limitations of my version:
+Hexadecimal and signed conversion now work.
+Parity still needs to be completed.
+
+Project source, template address:
+https://github.com/antonioclim/BBS-bit-byte-starter
+
+Complete `evidence.md` as you work. Record the final SHA
+only in Moodle, after the last commit and push.
