@@ -58,7 +58,8 @@ Salvați aceste însemnări înainte de commitul final. După ultimul push, veri
 - I also added a custom test for 15, expecting 0F.
 - After running S05, all 32 tests passed, including
   the test for all 256 possible byte values.
-- Confirmation after push: Pending.
+- Confirmation after push: Verified that the changes
+  appear on GitHub and my local working tree is clean.
 
 ### What I need to resume work
 
@@ -69,17 +70,34 @@ Salvați aceste însemnări înainte de commitul final. După ultimul push, veri
   in S06.
 ## EN-GB · S06
 
-- Observed problem (input / expected / observed):
-- My hypothesis before consulting Gemini:
-- I used: Gemini / prepared fallback response:
-- One precise claim from that response:
-- What the claim predicts for my chosen test:
-- Test (input / expected / observed), before and after the fix if relevant:
-- My conclusion: what the results support and what they do not prove:
+- I noticed that 128 returned 128 instead of -128.
+
+- At first, I thought the problem was subtracting 256.
+
+- I used the prepared example and asked ChatGPT for help.
+
+- I learned that the binary value can be correct even
+  if the signed value is wrong.
+
+- For 128, I expected 10000000 and -128.
+
+- Before fixing the code, I had 35 passed and 3 failed.
+
+- I changed > to >= because 128 was not included.
+
+- After the change, all 38 tests passed.
+
+- The tests show that the signed conversion works,
+  but other parts of the program can still have problems.
+
 - Issue URL:
-- Pull request URL:
-- Confirmation: I merged the PR, switched to main and pulled:
-- First check in S07:
+  https://github.com/banicastefan26/BTI-Byte-Lab/issues/1
+
+- Pull request URL: Pending.
+
+- Merge and pull: Pending.
+
+- Next seminar: Check my branch and run S06 again.
 
 ## EN-GB · S07
 

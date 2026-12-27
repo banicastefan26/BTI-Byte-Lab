@@ -1,5 +1,4 @@
 
-
 globalThis.CustomTests = [
     {
         label: 'Example / Exemplu: binary 255',
@@ -12,5 +11,11 @@ globalThis.CustomTests = [
         input: 15,
         operation: 'hex',
         expected: '0F'
+    },
+    {
+        label: 'Signed interpretation boundary',
+        input: 128,
+        operation: 'signed',
+        expected: -128
     }
 ];
