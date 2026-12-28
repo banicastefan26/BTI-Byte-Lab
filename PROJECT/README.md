@@ -67,15 +67,15 @@ Start with **baseline**. S05, S06 and S07 also check the preceding stages; later
 - [x] S05: two-character hexadecimal output, tests,
   commit and push. All 32 tests passed.
 
-- [ ] S06: The signed conversion bug is fixed.
-  All 38 tests passed on the fix branch.
-  Pull request and merge are still pending.
+- [x] S06: Fixed the signed conversion bug and added
+  a custom test. Merged the PR and updated main.
+  All 38 tests passed.
 
 - [ ] S07: variant **[A / B]**, three custom tests,
   final commit, push, fresh clone and Moodle submission.
 
 Additional instructions or limitations of my version:
-Hexadecimal and signed conversion now work.
+Hexadecimal and signed conversion now work.s
 Parity still needs to be completed.
 
 Project source, template address:

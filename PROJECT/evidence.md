@@ -93,11 +93,14 @@ Salvați aceste însemnări înainte de commitul final. După ultimul push, veri
 - Issue URL:
   https://github.com/banicastefan26/BTI-Byte-Lab/issues/1
 
-- Pull request URL: Pending.
+- Pull request URL:
+  https://github.com/banicastefan26/BTI-Byte-Lab/pull/2
 
-- Merge and pull: Pending.
+- I merged the PR, went back to main and used git pull.
+  I ran S06 again and all 38 tests passed.
 
-- Next seminar: Check my branch and run S06 again.
+- Next seminar: Check my branch and run S06 again
+  before starting S07.
 
 ## EN-GB · S07
 
