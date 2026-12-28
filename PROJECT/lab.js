@@ -48,7 +48,8 @@
     // Helper supplied / Funcție auxiliară deja implementată: countOnes8(u).
     if (mode === 'even') {
       // S07 A TODO: return the even-parity bit / returnați bitul pentru paritate pară.
-      return null;
+      let k = countOnes8(u);
+      return k % 2;
     }
     if (mode === 'odd') {
       // S07 B TODO: return the odd-parity bit / returnați bitul pentru paritate impară.

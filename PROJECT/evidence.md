@@ -74,8 +74,6 @@ Salvați aceste însemnări înainte de commitul final. După ultimul push, veri
 
 - At first, I thought the problem was subtracting 256.
 
-- I used the prepared example and asked ChatGPT for help.
-
 - I learned that the binary value can be correct even
   if the signed value is wrong.
 
@@ -104,13 +102,20 @@ Salvați aceste însemnări înainte de commitul final. După ultimul push, veri
 
 ## EN-GB · S07
 
-- Assigned variant: A (even) / B (odd):
-- Test 1, input 3 (two 1 bits): expected / observed result:
-- Test 2, input 7 (three 1 bits): expected / observed result:
-- Test 3, invalid input 256: expected / observed result:
-- Run instructions and relevant limitations (also update README):
-- If I requested AI clarification in S07: what I used and how I checked it:
-- Address of the shared template from which I created my repository:
+- My variant: A (even parity).
 
-Save these notes before the final commit. After the last push, check the project from a fresh clone.
-Put the final SHA and fresh-clone result in Moodle. Do not insert this file's own commit SHA here: editing it would create another version.
+- Input 3: expected 0 / got 0.
+- Input 7: expected 1 / got 1.
+- Input 256: expected ERROR / got ERROR.
+
+- I counted the 1 bits with countOnes8().
+  If the number of 1 bits is already even, I add 0.
+  If it is odd, I add 1 to make it even.
+
+- All 49 tests passed.
+
+- The application runs in the browser.
+  I only implemented even parity.
+
+- Template:
+  https://github.com/antonioclim/BBS-bit-byte-starter

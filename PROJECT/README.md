@@ -71,12 +71,13 @@ Start with **baseline**. S05, S06 and S07 also check the preceding stages; later
   a custom test. Merged the PR and updated main.
   All 38 tests passed.
 
-- [ ] S07: variant **[A / B]**, three custom tests,
-  final commit, push, fresh clone and Moodle submission.
+- [ ] S07: Variant A (even parity) implemented.
+  Three custom tests added. All 49 tests passed.
+  Final push, fresh clone and submission pending.
 
 Additional instructions or limitations of my version:
-Hexadecimal and signed conversion now work.s
-Parity still needs to be completed.
+Hexadecimal, signed conversion and even parity work.
+Odd parity is not implemented because my variant is A.
 
 Project source, template address:
 https://github.com/antonioclim/BBS-bit-byte-starter

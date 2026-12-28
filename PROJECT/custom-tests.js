@@ -1,4 +1,3 @@
-
 globalThis.CustomTests = [
     {
         label: 'Example / Exemplu: binary 255',
@@ -17,5 +16,23 @@ globalThis.CustomTests = [
         input: 128,
         operation: 'signed',
         expected: -128
+    },
+    {
+        label: 'A: two 1 bits',
+        input: 3,
+        operation: 'parity-even',
+        expected: 0
+    },
+    {
+        label: 'A: three 1 bits',
+        input: 7,
+        operation: 'parity-even',
+        expected: 1
+    },
+    {
+        label: 'Reject 256',
+        input: '256',
+        operation: 'parse-error',
+        expected: 'ERROR'
     }
 ];
